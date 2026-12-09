@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Lesion-level CD20+ / CD8A+ density as a swarm + violin plot (replaces the reverse-cumulative panel).
+"""Lesion-level CD20+ / CD8A+ density as a swarm + violin plot 
 
 Usage: python3 lesion_density_swarm.py INPUT.txt OUTDIR [--aggregate-frac 0.5]
 
-INPUT.txt is the same QuPath annotation export read by lesion_lymphocyte_density.py. Every lesion is one dot.
+INPUT.txt is the  QuPath annotation export. Every lesion annotation is one dot.
 Zero-density lesions sit in a labelled band below the axis break, and a dashed line marks the
 non-lesion (healthy) liver density. Percentages for each zone are printed on the plot.
 """
